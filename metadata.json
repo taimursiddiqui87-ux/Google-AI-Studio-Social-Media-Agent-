@@ -1,0 +1,6 @@
+{
+  "name": "Social Media Agent",
+  "description": "An automated social media content generator, calendar planner, and AI engagement agent for TaimurTools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
